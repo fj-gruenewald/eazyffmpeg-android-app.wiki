@@ -1,53 +1,55 @@
 ## Installation
+Zum Installieren der Applikation müssen Sie die „app-release.apk“ aus dem „_release“ Ordner auf ihr Mobilgerät kopieren. Haben Sie die „app-release.apk“ auf ihr Mobilgerät kopiert, können Sie diese im File Explorer ihres Mobilgeräts aufrufen und die Installation der Applikation beginnt automatisch.
+Um Apps aus unbekannten Quellen installieren zu können, müssen Sie dies in den Entwicklereinstellungen aktiviert haben. Sollten Sie die Einstellung bereits aktiviert haben, überspringen Sie diesen Schritt. Um den Punkt „unbekannte Quellen zulassen“ zu aktivieren, gehen Sie wie folgt vor. Navigieren Sie zu den Einstellungen ihres Mobilgeräts, finden Sie den Eintrag mit der Seriennummer des Mobilgeräts und beginnen Sie diesen schnell hintereinander zu berühren. Nach einer gewissen Zeit erscheint eine kleine Anmerkung, dass Sie den Entwicklermodus Ihres Mobilgeräts aktiviert haben. Im Menü befindet sich nun der neue Menüpunkt „Entwickler Optionen“, unter dem Sie „Apps aus unbekannten Quellen zulassen“ finden. Dies müssen Sie aktivieren.
 
 
 <br/>
 
 ## Video Erstellen
 #### Video aus Bild erstellen
-
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Video Creation“. Im oberen Auswahlmenü ist standardmäßig die Option „video from image“ (video aus Bild) aktiviert. Wählen Sie nun ein Bild aus, indem Sie unter „Input Image File*s“ das Ordner Symbol berühren. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Bild von Ihrem Mobilgerät auszuwählen. Bestätigen Sie dann Ihre Auswahl mit „Done“. Mit einer leichten Wischbewegung nach oben sehen sie dann die Schaltfläche „Create Video“. Betätigen Sie diese. Unter „Process Info“ sehen Sie nun den Fortschritt Ihrer Videoerstellung. Zeigt „Process Info“ „finished successfully“ an, ist die Videoerstellung beendet.
 
 #### Video aus mehreren Bildern erstellen
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Video Creation“. Im oberen Auswahlmenü ist standardmäßig die Option „video from image“ (video aus Bild) aktiviert. Berühren Sie den kleinen Pfeil nach unten neben dem Text „video from image“ und wählen Sie im nun angezeigten Menü „video from multiple images“ (video aus mehreren Bildern) aus. Wählen Sie nun eins oder mehrere Bilder aus, indem Sie unter „Input Image File*s“ das Ordner Symbol berühren. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein oder mehrere Bilder von ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“. Mit einer leichten Wischbewegung nach oben sehen Sie dann die Schaltfläche „Create Video“. Betätigen Sie diese. Unter „Process Info“ sehen Sie nun den Fortschritt Ihrer Videoerstellung. Zeigt „Process Info“ „finished successfully“ an, ist die Videoerstellung beendet.
 
 <br/>
 
 ## Video schneiden
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Video Cutting“. Berühren Sie im oberen Seitenbereich den Ordner unter „Input File“. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Video von ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“. Betätigen Sie nun das Uhrensymbol neben „From“ und wählen Sie die Startzeit des neuen Videos aus. Das Textfeld links neben dem Uhrensymbol zeigt Ihre Auswahl an. Betätigen Sie nun das Uhrensymbol neben „To“ und wählen Sie die Endzeit des neuen Videos aus. Das Textfeld links neben dem Uhrensymbol zeigt ihre Auswahl an. Start- und Endzeit des neuen Videos müssen in der Zeit des alten Videos liegen und dürfen nicht bis zu letzter Sekunde des Ursprungsvideos gehen. Die Applikation wird Sie auf fehlerhafte Eingaben hinweisen. Wenn Sie alle Eingaben getätigt haben, betätigen Sie die Schaltfläche „Trim Video“, um den Prozess zu starten. Unter „Process Info“ sehen Sie nun den Fortschritt Ihres Videoschnitt Prozesses. Zeigt „Process Info“ „finished successfully“ an, ist der Schnittprozess beendet.
 
 <br/>
 
 ## Video komprimieren
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Compress“. Berühren Sie im oberen Seitenbereich den Ordner unter „Input File“. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Video von Ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“. Betätigen Sie nun die Schaltfläche „Compress Video“, um den Prozess zu starten. Unter „Process Info“ sehen Sie nun den Fortschritt Ihrer Videokomprimierung. Zeigt „Process Info“ „finished successfully“ an, ist die Videokomprimierung beendet.
 
 <br/>
 
 ## Text zu Video hinzufügen
-
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Compress“. Berühren Sie im oberen Seitenbereich den Ordner unter „Input File“. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Video von Ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“. Geben Sie in das Textfeld rechts neben „Text“ den gewünschten Text an, der im Video angezeigt werden soll. Berühren Sie den Pfeil rechts neben „Color“, um eine der verfügbaren Farben für Ihren Text zu wählen. Berühren Sie den Pfeil rechts neben „Font Size“, um die gewünschte Größe für den Text festzulegen. Mithilfe der „X“ und „Y“ Werte unter „Location in % per axis“ können Sie prozentual den Darstellungsort Ihres Textes festlegen. Das Koordinatensystem entspringt dabei der oberen linken Ecke des Videos. Somit liefert X:50 Y:50 Text, der genau in der Mitte des Videos beginnt. Mit einer leichten Wischbewegung nach oben sehen Sie dann die Schaltfläche „Add Text“. Betätigen Sie diese. Unter „Process Info“ sehen Sie nun den Fortschritt Ihrer Videoerstellung. Zeigt „Process Info“ „finished successfully“ an, ist das Hinzufügen des Texts beendet.
 
 <br/>
 
 ## Effekte zu Video Hinzufügen
 #### Fade In Fade Out
-
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Effects“. Berühren Sie im oberen Seitenbereich den Ordner unter „Input File“. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Video von ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“.  Im darunter befindlichen Auswahlmenü ist standardmäßig die Option „fade-in-fade-out“ aktiviert. Betätigen Sie nun die Schaltfläche „Add Effects to Video“, um den Prozess zu starten. Unter „Process Info“ sehen Sie nun den Fortschritt Ihres Effekt Prozesses. Zeigt „Process Info“ „finished successfully“ an, wurde der Effekt erfolgreich angewandt.
 
 #### Slow Motion
-
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Effects“. Berühren Sie im oberen Seitenbereich den Ordner unter „Input File“. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Video von ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“. Im oberen Auswahlmenü ist standardmäßig die Option „fade-in-fade-out“ aktiviert. Berühren Sie den kleinen Pfeil nach unten neben dem Text „fade-in-fade-out“ und wählen Sie im nun angezeigten Menü „slow-motion“ (langsame Bewegung) aus. Betätigen Sie nun die Schaltfläche „Add Effects to Video“ um den Prozess zu starten. Unter „Process Info“ sehen Sie nun den Fortschritt Ihres Effekt Prozesses. Zeigt „Process Info“ „finished successfully“ an, wurde der Effekt erfolgreich angewandt.
 
 #### Fast Motion
-
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Effects“. Berühren Sie im oberen Seitenbereich den Ordner unter „Input File“. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Video von ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“. Im darunter befindlichen Auswahlmenü ist standardmäßig die Option „fade-in-fade-out“ aktiviert. Berühren Sie den kleinen Pfeil nach unten neben dem Text „fade-in-fade-out“ und wählen Sie im nun angezeigten Menü „fast-motion“ (schnelle Bewegung) aus. Betätigen Sie nun die Schaltfläche „Add Effects to Video“ um den Prozess zu starten. Unter „Process Info“ sehen Sie nun den Fortschritt Ihres Effekt Prozesses. Zeigt „Process Info“ „finished successfully“ an, wurde der Effekt erfolgreich angewandt.
 
 #### Rückwärts
-
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Effects“. Berühren Sie im oberen Seitenbereich den Ordner unter „Input File“. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Video von ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“. Im darunter befindlichen Auswahlmenü ist standardmäßig die Option „fade-in-fade-out“ aktiviert. Berühren Sie den kleinen Pfeil nach unten neben dem Text „fade-in-fade-out“ und wählen Sie im nun angezeigten Menü „reverse“ (rückwärts) aus. Betätigen Sie nun die Schaltfläche „Add Effects to Video“ um den Prozess zu starten. Unter „Process Info“ sehen Sie nun den Fortschritt Ihres Effekt Prozesses. Zeigt „Process Info“ „finished successfully“ an, wurde der Effekt erfolgreich angewandt.
 
 <br/>
 
 ## Video Transformieren
 #### Video Vertikal Spiegeln
-
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Crop & Flip“. Berühren Sie im oberen Seitenbereich den Ordner unter „Input File“. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Video von ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“.  Im darunter befindlichen Auswahlmenü ist standardmäßig die Option „Vertical Flip“ aktiviert. Betätigen Sie nun die Schaltfläche „Transform Video“, um den Prozess zu starten. Unter „Process Info“ sehen Sie nun den Fortschritt Ihres Transformation Prozesses. Zeigt „Process Info“ „finished successfully“ an, ist der Transformationsprozess beendet.
 
 #### 16:9 Seitenverhältnis
-
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Crop & Flip“. Berühren Sie im oberen Seitenbereich den Ordner unter „Input File“. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Video von Ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“. Im darunter befindlichen Auswahlmenü ist standardmäßig die Option „Vertical Flip“ aktiviert. Berühren Sie den kleinen Pfeil nach unten neben dem Text „Vertical Flip“ und wählen Sie im nun angezeigten Menü „Aspect Ratio 16:9“ aus. Betätigen Sie nun die Schaltfläche „Transform Video“, um den Prozess zu starten. Unter „Process Info“ sehen Sie nun den Fortschritt Ihres Transformation Prozesses. Zeigt „Process Info“ „finished successfully“ an, ist der Transformationsprozess beendet.
 
 #### 4:3 Seitenverhältnis
-
-
-
-_Note: Automated Translation_
+Navigieren Sie im Hauptmenü der App auf den Menüpunkt „Crop & Flip“. Berühren Sie im oberen Seitenbereich den Ordner unter „Input File“. Es öffnet sich ein Dialog, der es Ihnen ermöglicht ein Video von Ihrem Mobilgerät auszuwählen. Bestätigen Sie dann ihre Auswahl mit „Done“. Im darunter befindlichen Auswahlmenü ist standardmäßig die Option „Vertical Flip“ aktiviert. Berühren Sie den kleinen Pfeil nach unten neben dem Text „Vertical Flip“ und wählen Sie im nun angezeigten Menü „Aspect Ratio 4:3“ aus. Betätigen Sie nun die Schaltfläche „Transform Video“, um den Prozess zu starten. Unter „Process Info“ sehen Sie nun den Fortschritt Ihres Transformation Prozesses. Zeigt „Process Info“ „finished successfully“ an, ist der Transformationsprozess beendet.
